@@ -65,3 +65,12 @@ Key motivating and related works logged in the literature search:
 - G. Sergeant-Perthuis, E. Tsigaridas, and J. Tsukahara, *Exact Algebraic Computation of Learning Coefficients for Two-Dimensional Singular Models* (2026), `arXiv:2608.20183`.
 
 Note: Checksums printed in the paper or companion dossier identify the audited source files as of that document's build. `READER_CHECKSUMS.json` maps each shipped file whose bytes differ from those digests to the copy supplied here: `reader_sha256` is the digest of the shipped file in this repository, `source_sha256` is the pre-export source digest before reader-copy edits, and `dossier_sha256` records the pre-edit dossier digest for Lean files whose comments changed after the dossier was built while their Lean code stayed identical. Verification receipts and fidelity manifests (`receipt.json`, `fidelity.json`) are reissued on recertification and do not carry `dossier_sha256` entries in `READER_CHECKSUMS.json` (and appear there only when reader-copy sanitization modifies them), so their digests can differ from the printed ones.
+- Inês B. Henriques, M. Varbaro, "Test, multiplier and invariant ideals" ([arXiv:1407.4324](https://arxiv.org/abs/1407.4324)).
+- Simon Pepin Lehalleur, Richárd Rimányi, "Geometry of fibers of the multiplication map of deep linear neural networks" ([arXiv:2411.19920](https://arxiv.org/abs/2411.19920)).
+- Yuki Kurumadani, "Upper Bounds for Local Learning Coefficients of Three-Layer Neural Networks" ([arXiv:2603.12785](https://arxiv.org/abs/2603.12785)).
+- Naoki Hayashi, Yota Maeda, Yasushi Esaki, "Singularities of Non-negative Matrix Factorization and their application to Bayesian inference" ([arXiv:2609.34043](https://arxiv.org/abs/2609.34043)).
+- Kamillo Ferry, Anthea Monod, Keisuke Yano, "Singular Geometry of Low-Rank Adaptation" ([arXiv:2610.32854](https://arxiv.org/abs/2610.32854)).
+- Jiahua Tian, "Small-ball asymptotics of Gaussian matrix products: Open Fermi shells and the Grassmannian" ([arXiv:2611.22414](https://arxiv.org/abs/2611.22414)).
+- Giacomo Graziani, "Learning Coefficients at Exceptional Singularities of Fully Connected Polynomial Neural Networks" ([arXiv:2611.25863](https://arxiv.org/abs/2611.25863)).
+- Weiqiang Wang, "Resolution of singularities of null cones" ([arXiv:math/0005078](https://arxiv.org/abs/math/0005078)).
+- Santosh Kumar, S Sai Charan, "Spectral statistics for the difference of two Wishart matrices" ([doi:10.1088/1751-8121/abc3fe](https://doi.org/10.1088/1751-8121/abc3fe)).

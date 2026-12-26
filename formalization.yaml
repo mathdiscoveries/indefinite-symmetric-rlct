@@ -174,6 +174,94 @@ sources:
     location: "https://arxiv.org/abs/2608.20183"
     relationship: background
     note: "arXiv:2608.20183 (August 2026); open-access arXiv v2 PDF read directly (Section 1, Definition 1.1; Section 2.2, Theorems 2.11-2.12; Section 3, Algorithm 1 and Theorems 3.1-3.4; Section 4, Definition 4.1 and Table 1). Exact algorithm for the local RLCT at the origin of bivariate polynomials over Q; the smallest case p = q = N = 1 of this paper lies in that two-variable scope, while the general (p+q)N-variable family does not."
+  - title: "Test, multiplier and invariant ideals"
+    authors:
+      - "Inês B. Henriques"
+      - "M. Varbaro"
+    id: "arXiv:1407.4324"
+    type: paper
+    location: "https://arxiv.org/abs/1407.4324"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "Geometry of fibers of the multiplication map of deep linear neural networks"
+    authors:
+      - "Simon Pepin Lehalleur"
+      - "Richárd Rimányi"
+    id: "arXiv:2411.19920"
+    type: paper
+    location: "https://arxiv.org/abs/2411.19920"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "Upper Bounds for Local Learning Coefficients of Three-Layer Neural Networks"
+    authors:
+      - "Yuki Kurumadani"
+    id: "arXiv:2603.12785"
+    type: paper
+    location: "https://arxiv.org/abs/2603.12785"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "Singularities of Non-negative Matrix Factorization and their application to Bayesian inference"
+    authors:
+      - "Naoki Hayashi"
+      - "Yota Maeda"
+      - "Yasushi Esaki"
+    id: "arXiv:2609.34043"
+    type: paper
+    location: "https://arxiv.org/abs/2609.34043"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "Singular Geometry of Low-Rank Adaptation"
+    authors:
+      - "Kamillo Ferry"
+      - "Anthea Monod"
+      - "Keisuke Yano"
+    id: "arXiv:2610.32854"
+    type: paper
+    location: "https://arxiv.org/abs/2610.32854"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "Small-ball asymptotics of Gaussian matrix products: Open Fermi shells and the Grassmannian"
+    authors:
+      - "Jiahua Tian"
+    id: "arXiv:2611.22414"
+    type: paper
+    location: "https://arxiv.org/abs/2611.22414"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "Learning Coefficients at Exceptional Singularities of Fully Connected Polynomial Neural Networks"
+    authors:
+      - "Giacomo Graziani"
+    id: "arXiv:2611.25863"
+    type: paper
+    location: "https://arxiv.org/abs/2611.25863"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "Resolution of singularities of null cones"
+    authors:
+      - "Weiqiang Wang"
+    id: "arXiv:math/0005078"
+    type: paper
+    location: "https://arxiv.org/abs/math/0005078"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "Spectral statistics for the difference of two Wishart matrices"
+    authors:
+      - "Santosh Kumar"
+      - "S Sai Charan"
+    id: "doi:10.1088/1751-8121/abc3fe"
+    type: paper
+    location: "https://doi.org/10.1088/1751-8121/abc3fe"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
 
 related_formalizations: []
 
