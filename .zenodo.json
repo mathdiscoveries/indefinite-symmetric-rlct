@@ -105,6 +105,11 @@
       "identifier": "https://arxiv.org/abs/2608.20183",
       "relation": "references",
       "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://doi.org/10.1088/1751-8121/abc3fe",
+      "relation": "references",
+      "resource_type": "publication-article"
     }
   ],
   "notes": "Generated and checked by AI systems directed by the author. Covers all 12 main results and 2 supporting propositions (14 of 14 compared declarations) in pure-kernel Lean 4 (zero sorry outside Challenge.lean, zero native_decide, standard axioms only). No human mathematician has yet refereed the proof."
