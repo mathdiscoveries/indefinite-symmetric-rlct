@@ -5,7 +5,7 @@
       "orcid": "0000-0001-6221-9014"
     }
   ],
-  "title": "Exact RLCT, Rank-Stratum Multiplicity, and Signature Transitions in Indefinite Symmetric Matrix Factorization",
+  "title": "Exact RLCT, rank-stratum multiplicity, and signature transitions in indefinite symmetric factorization",
   "description": "For real matrices U (p by N), V (q by N) with p+q >= 1, N >= 1, and a real symmetric target M_0 of inertia signature (r_+, r_-) (r_+ <= p, r_- <= q, r = r_+ + r_- <= N), the squared Frobenius loss ||U^T U - V^T V - M_0||_F^2 has exact real log canonical threshold lambda = [r(2N - r + 1) + k(2N' - k + 1) + (pBar - k)(N' - k)]/4, where p' = p - r_+, q' = q - r_-, N' = N - r, pBar = max(p', q'), and k = min(p', q', N'). Every zero has stacked rank in {r, ..., r+k}, with constant local exponent lambda and local multiplicity 2 if and only if p' = q' in [1, N'] and rank < r+q', dropping to 1 on the maximal-rank stratum. Corollaries establish compact-domain scaling, pure PSD Gram factorization (recovering Treisman 2026, Proposition 5.1, and Drton, McCormack, and Windisch 2026, Theorem 4.1, minus scalar noise 1/2), bias-free fixed-unit-readout zero-target scalar-output two-matrix bilinear models and fixed-unit-sign quadratic networks under standard Gaussian squared L^2 loss, the exact real-vs-half-SymDim equality wall and unbounded ratios at M_0 = 0, strict RLCT decrease (N+1-p)/4 < 0 when adding a negative row at M_0 = 0 for p >= N+2 and q < N, and target-signature splitting. Companion page: https://mathdiscoveries.org/results/indefinite-symmetric-rlct",
   "upload_type": "software",
   "access_right": "open",
@@ -110,6 +110,51 @@
       "identifier": "https://doi.org/10.1088/1751-8121/abc3fe",
       "relation": "references",
       "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2603.01192",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1407.4324",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2411.19920",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2603.12785",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2609.34043",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2610.32854",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2611.22414",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2611.25863",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/math/0005078",
+      "relation": "references",
+      "resource_type": "publication-preprint"
     }
   ],
   "notes": "Generated and checked by AI systems directed by the author. Covers all 12 main results and 2 supporting propositions (14 of 14 compared declarations) in pure-kernel Lean 4 (zero sorry outside Challenge.lean, zero native_decide, standard axioms only). No human mathematician has yet refereed the proof."

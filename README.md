@@ -1,4 +1,4 @@
-# IndefiniteSymmetricRlct (Lean 4)
+# Exact RLCT, rank-stratum multiplicity, and signature transitions in indefinite symmetric factorization (Lean 4)
 
 > Generated and machine-checked by AI systems. No human mathematician has yet refereed the proof.
 
@@ -73,4 +73,4 @@ Key motivating and related works logged in the literature search:
 - Weiqiang Wang, "Resolution of singularities of null cones" ([arXiv:math/0005078](https://arxiv.org/abs/math/0005078)).
 - Santosh Kumar, S Sai Charan, "Spectral statistics for the difference of two Wishart matrices" ([doi:10.1088/1751-8121/abc3fe](https://doi.org/10.1088/1751-8121/abc3fe)).
 
-Note: `READER_CHECKSUMS.json` maps each shipped file whose bytes differ from the audited source file to the copy supplied here: `reader_sha256` is the digest of the shipped file in this repository, and `source_sha256` is the digest of the source file before reader-copy edits. A Lean file whose comments changed after the audit, with its Lean code unchanged, also carries its digest at the audit.
+Note: `READER_CHECKSUMS.json` maps each shipped file whose bytes differ from the audited source file to the copy supplied here: `reader_sha256` is the digest of the shipped file in this repository, and `source_sha256` is the digest of the source file before reader-copy edits. A Lean file whose comments changed after an earlier audit, with its Lean code unchanged, also carries its digest at that audit. `per_file_sha256` in `receipt.json` lists only Lean files, as shipped; for the other files named in `READER_CHECKSUMS.json`, that list is the source.

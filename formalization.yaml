@@ -2,7 +2,7 @@
 version: "v0.4"
 
 project:
-  name: "Exact RLCT, Rank-Stratum Multiplicity, and Signature Transitions in Indefinite Symmetric Matrix Factorization"
+  name: "Exact RLCT, rank-stratum multiplicity, and signature transitions in indefinite symmetric factorization"
   description: "We determine two-sided sublevel-volume scaling of \\|U^TU-V^TV-M_0\\|_F^2 on real px N,qx N matrices U,V (p+q>=1,N>=1) and symmetric M_0 of real inertia (r_+,r_-) (r_+<= p,r_-<= q,r=r_++r_-<= N). With p'=p-r_+,q'=q-r_-,N'=N-r,k=min(p',q',N'), the real log canonical threshold \\lambda=[r(2N-r+1)+k(2N'-k+1)+(max(p',q')-k)(N'-k)]/4 has multiplicity m=2 if p'=q' in [1,N'], else 1. Every zero W of U^TU-V^TV=M_0 has stacked rank r+s (0<= s<= k), all attained. Frobenius balls about W attain (\\lambda,m) unless m=2 and s=q', with multiplicity 1 strictly below and 2 above the positive distance to lower-rank zeros. A compact set with an interior zero attains (\\lambda,m) if m=1 or that zero has rank <r+q', and (\\lambda,1) if m=2 and every zero (boundary included) has rank r+q'. Corollaries recover Treisman's PSD Gram law (Drton et al.'s undercomplete PPCA minus scalar noise). Under standard-Gaussian squared L^2 loss, they solve bias-free fixed-unit-readout scalar-output two-matrix bilinear models (zero target) and bias-free homogeneous fixed-unit-sign quadratic networks (feasible targets). Strict excess above N(N+1)/4, negative-row drops, and signature splits follow. Companion archive page: https://mathdiscoveries.org/results/indefinite-symmetric-rlct"
   authors:
     - "Tyler B. Hughes"
@@ -15,7 +15,7 @@ classification:
   msc2020: ["14B05", "62F12", "68T07"]
 
 sources:
-  - title: "Exact RLCT, Rank-Stratum Multiplicity, and Signature Transitions in Indefinite Symmetric Matrix Factorization"
+  - title: "Exact RLCT, rank-stratum multiplicity, and signature transitions in indefinite symmetric factorization"
     authors:
       - "Tyler B. Hughes"
     id: "https://doi.org/10.5281/zenodo.25316212"
